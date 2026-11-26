@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [d3dcrypted/llmops](https://github.com/d3dcrypted/llmops), in the [`finetuning-lora/`](https://github.com/d3dcrypted/llmops/tree/main/finetuning-lora) directory, together with the rest of the stack. This repository is archived and stays readable.
+
 # LLMOps LoRA Fine-tuning
 
 A provider-neutral scaffold for documenting and benchmarking parameter-efficient fine-tuning experiments. It starts with the contracts that make experiments reproducible before adding GPU-heavy training dependencies.
